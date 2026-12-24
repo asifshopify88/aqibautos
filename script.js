@@ -621,17 +621,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     // Prepare WhatsApp message
-    const inquiry = [
-
-      "Assalam-o-Alaikum Aqib Autos,",
-      "",
-      "I would like to make an inquiry through your website.",
-      `Name: ${name}`,
-      `Phone: ${phone}`,
-      `Subject: ${subject}`,
-      `Message: ${message}`
-
-    ].join("\n");
+    const inquiry = currentLanguage === "ur"
+      ? ["السلام علیکم عقیب آٹوز،", "", "میں آپ کی ویب سائٹ کے ذریعے معلومات حاصل کرنا چاہتا ہوں۔", "نام: " + name, "فون: " + phone, "موضوع: " + subject, "پیغام: " + message].join("\n")
+      : ["Assalam-o-Alaikum Aqib Autos,", "", "I would like to make an inquiry through your website.", "Name: " + name, "Phone: " + phone, "Subject: " + subject, "Message: " + message].join("\n");
 
 
     feedback.textContent =
