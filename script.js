@@ -393,7 +393,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       autoplayId = window.setInterval(
         () => goToSlide(currentSlide + 1),
-        5000
+        3000
       );
 
     }
