@@ -60,3 +60,59 @@
   .urdu-language .back-to-top{left:20px;right:auto}
 }
 500;600;700&display=swap');
+
+/* Footer typography: improve readability on desktop and mobile */
+.site-footer .footer-brand>p,
+.site-footer .footer-col p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+.site-footer .footer-col h4 {
+  font-size: 12px;
+  line-height: 1.6;
+}
+.site-footer .footer-col>a,
+.site-footer .footer-col>span {
+  font-size: 13px;
+  line-height: 1.9;
+}
+.site-footer .footer-whatsapp {
+  font-size: 12px;
+  padding: 12px 15px;
+}
+.site-footer .footer-bottom-inner {
+  font-size: 11px;
+  line-height: 1.8;
+}
+.urdu-language .site-footer .footer-brand>p,
+.urdu-language .site-footer .footer-col p,
+.urdu-language .site-footer .footer-col>a,
+.urdu-language .site-footer .footer-col>span {
+  font-size: 14px;
+  line-height: 2.1;
+}
+.urdu-language .site-footer .footer-col h4 {
+  font-size: 14px;
+  line-height: 2;
+}
+.urdu-language .site-footer .footer-bottom-inner {
+  font-size: 12px;
+  line-height: 2;
+}
+@media(max-width:760px) {
+  .site-footer .footer-brand>p,
+  .site-footer .footer-col p,
+  .site-footer .footer-col>a,
+  .site-footer .footer-col>span {
+    font-size: 13px;
+  }
+  .site-footer .footer-bottom-inner {
+    font-size: 11px;
+  }
+  .urdu-language .site-footer .footer-brand>p,
+  .urdu-language .site-footer .footer-col p,
+  .urdu-language .site-footer .footer-col>a,
+  .urdu-language .site-footer .footer-col>span {
+    font-size: 14px;
+  }
+}
