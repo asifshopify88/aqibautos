@@ -57,6 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "GET TO KNOW US": "ہمارے بارے میں جانیں", "ABOUT": "تعارف", "AQIB AUTOS": "عقیب آٹوز",
     "Your local destination for motorcycle spare parts in Uch Sharif.": "اوچ شریف میں موٹر سائیکل کے اسپیئر پارٹس کے لیے آپ کی مقامی دکان۔",
     "Aqib Autos is located at Hussaini Chowk, Uch Sharif. Get in touch with us to ask about motorcycle spare parts, product details and availability.": "عقیب آٹوز حسینی چوک، اوچ شریف میں واقع ہے۔ موٹر سائیکل کے اسپیئر پارٹس، تفصیلات اور دستیابی کے لیے ہم سے رابطہ کریں۔",
+    "We offer a wide range of spare parts for Honda, Suzuki and Yamaha motorcycles at reasonable, competitive prices. Visit Aqib Autos at Hussaini Chowk, Uch Sharif, and find the parts you need.": "ہمارے پاس ہونڈا، سوزوکی اور یاماہا موٹر سائیکلوں کے مختلف اسپیئر پارٹس مناسب اور مسابقتی قیمتوں پر دستیاب ہیں۔ اپنی ضرورت کے پارٹس کے لیے عقیب آٹوز، حسینی چوک اوچ شریف تشریف لائیں۔",
     "Get in Touch": "رابطہ کریں", "WE'RE HERE TO HELP": "ہم آپ کی مدد کے لیے موجود ہیں", "GET IN": "رابطہ", "TOUCH": "کریں",
     "Have a question about a motorcycle spare part? Call, email or send us a WhatsApp message.": "موٹر سائیکل کے کسی اسپیئر پارٹ کے بارے میں سوال ہے؟ ہمیں کال کریں، ای میل کریں یا واٹس ایپ پیغام بھیجیں۔",
     "CALL US": "ہمیں کال کریں", "Tap to call": "کال کرنے کے لیے دبائیں", "WHATSAPP": "واٹس ایپ", "Chat with us": "ہم سے بات کریں",
