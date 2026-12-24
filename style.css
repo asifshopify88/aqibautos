@@ -116,3 +116,18 @@
     font-size: 14px;
   }
 }
+
+
+/* About section body copy: readable size in both languages */
+.about-content>p:not(.about-lead) {
+  font-size: 15px;
+  line-height: 2;
+}
+.urdu-language .about-content>p:not(.about-lead) {
+  font-size: 17px;
+  line-height: 2.3;
+}
+@media(max-width:760px) {
+  .about-content>p:not(.about-lead) { font-size: 14px; }
+  .urdu-language .about-content>p:not(.about-lead) { font-size: 16px; }
+}
