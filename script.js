@@ -496,7 +496,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!name || !phone || !subject || !message) {
 
       feedback.textContent =
-        "Please complete all fields before continuing.";
+        currentLanguage === "ur" ? "آگے بڑھنے سے پہلے تمام خانے پُر کریں۔" : "Please complete all fields before continuing.";
 
       return;
 
@@ -513,7 +513,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ) {
 
       feedback.textContent =
-        "Please enter a valid phone number.";
+        currentLanguage === "ur" ? "براہِ کرم درست فون نمبر درج کریں۔" : "Please enter a valid phone number.";
 
       $("#phone").focus();
 
@@ -537,7 +537,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     feedback.textContent =
-      "Opening WhatsApp with your inquiry...";
+      currentLanguage === "ur" ? "آپ کے پیغام کے ساتھ واٹس ایپ کھولا جا رہا ہے..." : "Opening WhatsApp with your inquiry...";
 
 
     const url = whatsappUrl(inquiry);
