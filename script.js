@@ -69,6 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Chat on WhatsApp": "واٹس ایپ پر بات کریں", "QUICK LINKS": "اہم لنکس", "FIND OUR SHOP": "ہماری دکان تلاش کریں",
     "Visit Aqib Autos in Uch Sharif or use Google Maps to get directions.": "اوچ شریف میں عقیب آٹوز تشریف لائیں یا راستہ معلوم کرنے کے لیے گوگل میپس استعمال کریں۔",
     "Aqib Autos. All Rights Reserved.": "عقیب آٹوز۔ جملہ حقوق محفوظ ہیں۔", "Designed & Developed by": "ڈیزائن اور ڈیولپمنٹ:",
+    "/ BUILT FOR THE ROAD": "/ سڑک کے لیے تیار", "01 / SHOWCASE": "01 / نمائش", "02 / DETAILS": "02 / تفصیلات", "03 / QUALITY": "03 / معیار", "Uch Sharif, Pakistan": "اوچ شریف، پاکستان",
     "Please complete all fields before continuing.": "آگے بڑھنے سے پہلے تمام خانے پُر کریں۔", "Please enter a valid phone number.": "براہِ کرم درست فون نمبر درج کریں۔", "Opening WhatsApp with your inquiry...": "آپ کا پیغام واٹس ایپ پر کھولا جا رہا ہے۔"
   };
   const attributeTranslations = {
