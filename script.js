@@ -204,9 +204,11 @@ document.addEventListener("DOMContentLoaded", () => {
       ?.textContent.trim() ||
       "motorcycle spare parts";
 
-    link.href = whatsappUrl(
-      `Assalam-o-Alaikum, I want to inquire about ${productName}. Please share details.`
-    );
+    const productInquiry = currentLanguage === "ur"
+      ? "السلام علیکم، مجھے " + productName + " کے بارے میں معلومات درکار ہیں۔ براہِ کرم تفصیلات بتائیں۔"
+      : "Assalam-o-Alaikum, I want to inquire about " + productName + ". Please share details.";
+
+    link.href = whatsappUrl(productInquiry);
 
     link.target = "_blank";
     link.rel = "noopener";
