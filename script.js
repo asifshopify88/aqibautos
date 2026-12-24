@@ -189,6 +189,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   };
 
+  // Apply the saved language after the WhatsApp helper is initialized.
+  translatePage(currentLanguage);
 
   /* =========================================
      5. PRODUCT WHATSAPP INQUIRIES
