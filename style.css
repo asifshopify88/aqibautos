@@ -13,3 +13,50 @@
 @media(max-width:760px){.container{width:min(100% - 36px,560px)}.topbar-inner{justify-content:center}.topbar-inner>span{display:none}.topbar-links{width:100%;justify-content:space-between;gap:10px;font-size:10px}.nav-wrap{height:70px}.menu-toggle{display:grid;place-items:center}.main-nav{position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:10px 22px 20px;display:flex;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 18px 25px rgba(17,24,39,.1);opacity:0;visibility:hidden;transform:translateY(-8px);transition:.2s}.main-nav.open{opacity:1;visibility:visible;transform:translateY(0)}.nav-link{padding:12px 3px;border-bottom:1px solid #f0f1f3}.nav-link:after{display:none}.nav-whatsapp{justify-content:center;margin-top:13px}.hero{padding:65px 0 58px}.hero-grid{grid-template-columns:1fr;gap:42px}.hero h1{font-size:clamp(59px,14vw,78px)}.hero-text{font-size:13px}.hero-visual{min-height:340px;margin:0 4px}.hero-image-main{inset:0 19px 27px 23px}.hero-stamp{width:95px;height:110px}.hero-stamp strong{font-size:23px}.hero-image-small{width:120px;height:120px}.trust-grid{grid-template-columns:1fr;min-height:0;padding:8px 0}.trust-grid>div{justify-content:flex-start;border-right:0;border-bottom:1px solid #dfe2e6;padding:13px 8px}.trust-grid>div:last-child{border:0}.section{padding:70px 0}.section-heading{display:block;margin-bottom:30px}.section-heading>p{margin-top:14px}.section-heading h2,.about-content h2{font-size:50px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.product-image{height:155px}.product-info{padding:15px 13px 17px}.product-info h3{font-size:21px}.product-info p{font-size:10px;min-height:32px}.gallery-slide{height:340px}.gallery-slide figcaption{left:24px;bottom:45px;font-size:29px}.gallery-arrow{width:38px;height:38px}.gallery-arrow.prev{left:10px}.gallery-arrow.next{right:10px}.gallery-controls{right:15px;bottom:14px}.about-grid{grid-template-columns:1fr;gap:42px}.about-visual{height:350px;margin-right:8px}.about-content{padding:0 3px}.contact-grid{grid-template-columns:1fr}.contact-form-wrap{padding:25px 20px}.map-wrap{margin-top:38px;padding:15px}.map-heading{align-items:flex-start;flex-direction:column}.map-wrap iframe{height:300px}.footer-main{grid-template-columns:1fr 1fr;gap:35px 22px;padding-top:48px;padding-bottom:40px}.footer-brand{grid-column:1/-1}.footer-bottom-inner{padding:15px 0;align-items:flex-start;flex-direction:column;gap:7px}.floating-whatsapp{right:16px;bottom:16px;width:51px;height:51px}.back-to-top{right:20px;bottom:78px}}
 @media(max-width:420px){.topbar-links a:last-child{font-size:0}.topbar-links a:last-child svg{width:15px;height:15px}.brand-copy strong{font-size:23px}.hero-actions .btn{width:100%}.product-grid{grid-template-columns:1fr}.product-image{height:210px}.gallery-slide{height:280px}.footer-main{grid-template-columns:1fr}.footer-brand{grid-column:auto}.contact-card strong{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* =========================================
+   BILINGUAL LANGUAGE SWITCHER & URDU RTL
+========================================= */
+.language-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:76px;height:39px;padding:0 13px;border:1px solid #dfe3e7;border-radius:4px;background:#fff;color:#17202d;font-size:12px;font-weight:800;cursor:pointer;transition:.2s}
+.language-toggle:hover{border-color:var(--red);background:#fff5f3;color:var(--red)}
+.language-toggle-label{line-height:1}
+.urdu-language{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;line-height:2}
+.urdu-language body,.urdu-language button,.urdu-language input,.urdu-language textarea{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif}
+.urdu-language .topbar,.urdu-language .nav-link,.urdu-language .nav-whatsapp,.urdu-language .eyebrow,.urdu-language .btn,.urdu-language .trust-grid,.urdu-language .product-info,.urdu-language .section-note,.urdu-language .contact-card,.urdu-language .form-row,.urdu-language .footer-col,.urdu-language .footer-bottom{letter-spacing:0}
+.urdu-language .brand-copy small{letter-spacing:0}
+.urdu-language .hero h1,.urdu-language .section-heading h2,.urdu-language .about-content h2,.urdu-language .map-heading h3,.urdu-language .form-heading h3{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;line-height:1.9;letter-spacing:0}
+.urdu-language .hero h1{font-size:clamp(38px,5vw,60px)}
+.urdu-language .section-heading h2,.urdu-language .about-content h2{font-size:clamp(30px,4vw,46px)}
+.urdu-language .hero-text,.urdu-language .section-heading>p,.urdu-language .product-info p,.urdu-language .about-content>p,.urdu-language .form-heading p,.urdu-language .form-disclaimer{line-height:2.2}
+.urdu-language .nav-wrap,.urdu-language .topbar-inner,.urdu-language .topbar-links,.urdu-language .hero-actions,.urdu-language .contact-card,.urdu-language .map-heading,.urdu-language .footer-bottom-inner{direction:rtl}
+.urdu-language .nav-link:after{left:auto;right:0}
+.urdu-language .product-index{left:auto;right:13px}
+.urdu-language .hero-stamp{left:auto;right:0}
+.urdu-language .hero-image-main{inset:0 30px 32px 25px}
+.urdu-language .hero-image-small{right:auto;left:0}
+.urdu-language .hero-number{left:auto;right:31px}
+.urdu-language .about-visual{padding:0 0 30px 35px}
+.urdu-language .about-visual:before{left:0;right:25px}
+.urdu-language .about-tag{right:auto;left:0}
+.urdu-language .contact-card>span:nth-child(2){text-align:right}
+.urdu-language .contact-arrow{margin-left:0;margin-right:auto;transform:scaleX(-1)}
+.urdu-language .footer-col{align-items:flex-start}
+.urdu-language .gallery-slide figcaption{right:45px;left:auto;text-align:right}
+.urdu-language .gallery-controls{right:auto;left:28px}
+.urdu-language .gallery-arrow.prev{left:auto;right:18px}
+.urdu-language .gallery-arrow.next{right:auto;left:18px}
+.urdu-language .floating-whatsapp{right:auto;left:23px}
+.urdu-language .back-to-top{right:auto;left:29px}
+@media(max-width:760px){
+  .language-toggle{margin-left:auto;margin-right:12px;min-width:70px;height:36px}
+  .urdu-language .hero-image-main{inset:0 23px 27px 19px}
+  .urdu-language .about-visual{padding:0 0 30px 8px}
+  .urdu-language .gallery-slide figcaption{right:24px;left:auto}
+  .urdu-language .gallery-controls{right:auto;left:15px}
+  .urdu-language .gallery-arrow.prev{right:10px;left:auto}
+  .urdu-language .gallery-arrow.next{left:10px;right:auto}
+  .urdu-language .floating-whatsapp{left:16px;right:auto}
+  .urdu-language .back-to-top{left:20px;right:auto}
+}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap');
